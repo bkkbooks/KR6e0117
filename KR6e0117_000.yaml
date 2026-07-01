@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6e0117/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 華嚴經入法界品十八問答
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X03/X03n0218.xml
+    old_id: X03n0218
+hash: sha256:940f65b62812dea44afe4ca243353b6a57991817ebb8d47a65fe5201065a9054

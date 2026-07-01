@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6e0117/X/v1
+canonical_location: https://kanripo.org/bkk/KR6e0117/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 華嚴經入法界品十八問答
+  identifiers:
+    krp: KR6e0117
+    cbeta: X03n0218
+    cbeta_old_id: X03n0218
+    authorityid: CA0001406
+    json_key: X0218
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X03/X03n0218.xml
+    old_id: X03n0218
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6e0117_000-X.yaml, hash: 'sha256:940f65b62812dea44afe4ca243353b6a57991817ebb8d47a65fe5201065a9054'}
+  - {seq: 1, filename: KR6e0117_001-X.yaml, hash: 'sha256:fd2b3fe5a1b1f470b1b3e19501c74206df1a70fc2c4635416def762cb5d21bb8'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6e0117_000-X.markers.yaml, hash: 'sha256:3f513b2265af3135ce2f32aee2346016f500f70de36e47f5e8004e05aca414f0'}
+  - {seq: 1, role: markers, filename: assets/KR6e0117_001-X.markers.yaml, hash: 'sha256:111a25fdb02e39022e198b1b8927e8368a1059c6f4e68fcf374f93c2bd9ca29b'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6e0117_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 1225
+  label: 入法界品十八問答
+  type: juan
+  level: 1
+hash: sha256:8fe36ff2ea2a7ed58aebbb81c95a6d3188172dcba7b25c5cc69bc0d0c9ffbfbc
