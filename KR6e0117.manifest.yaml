@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6e0117_000.yaml, hash: 'sha256:940f65b62812dea44afe4ca243353b6a57991817ebb8d47a65fe5201065a9054'}
-  - {seq: 1, filename: KR6e0117_001.yaml, hash: 'sha256:6ecb0fc8d35da0a1499ebf15ef551045f77517432906c91fbf334746f5475499'}
+  - {seq: 1, filename: KR6e0117_001.yaml, hash: 'sha256:fd2b3fe5a1b1f470b1b3e19501c74206df1a70fc2c4635416def762cb5d21bb8'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6e0117_001.markers.yaml, hash: 'sha256:2634d97bb12f6aa7efe25dd398739c289aebb1e4e9520593e2b07429833fb141'}
+  - {seq: 0, role: markers, filename: assets/KR6e0117_000.markers.yaml, hash: 'sha256:657f41e74f2c95b7189713540168299493d6188f2e098f25850303c67976accd'}
+  - {seq: 1, role: markers, filename: assets/KR6e0117_001.markers.yaml, hash: 'sha256:548c6ed930399b116ee78f9c17663bf1109faac755f40547cf635489bdec39f6'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 入法界品十八問答
   type: juan
   level: 1
-hash: sha256:858936f851e817e5ebada038b633d2078e2fa3c54b38e642ee51107394b56f1e
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:c76a648d66c3334fd5f9932b0e85cf210e518457a2abc7d8be6cecf030c5d81d
